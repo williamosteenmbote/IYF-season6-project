@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #0d0d0d;
+    color: white;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+}
+
+.logo {
+    color: orange;
+    font-weight: bold;
+    font-size: 22px;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #aaa;
+}
+
+nav a.active,
+nav a:hover {
+    color: orange;
+}
+
+.hire-btn {
+    background: orange;
+    border: none;
+    padding: 10px 20px;
+    color: white;
+    border-radius: 5px;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 60px;
+}
+
+.left {
+    max-width: 500px;
+}
+
+.left .intro {
+    color: #888;
+}
+
+.left h2 {
+    margin: 10px 0;
+}
+
+.left h1 {
+    font-size: 50px;
+    color: orange;
+    margin-bottom: 20px;
+}
+
+/* BUTTONS */
+.buttons {
+    margin: 20px 0;
+}
+
+.primary {
+    background: orange;
+    border: none;
+    padding: 12px 25px;
+    margin-right: 10px;
+    color: white;
+    border-radius: 5px;
+}
+
+.secondary {
+    background: transparent;
+    border: 1px solid #555;
+    padding: 12px 25px;
+    color: white;
+    border-radius: 5px;
+}
+
+/* STATS */
+.stats {
+    display: flex;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.stats h3 {
+    color: orange;
+}
+
+/* RIGHT IMAGE */
+.right img {
+    width: 350px;
+    border-radius: 50%;
+    filter: grayscale(100%);
+}
